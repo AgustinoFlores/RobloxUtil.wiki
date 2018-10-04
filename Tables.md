@@ -129,3 +129,59 @@ tables.removeValue(arr, "Okay")
 
 [Back to top](#top)
 ***
+
+### slice
+##### tab, startIndex, endIndex
+Selects a part of an array starting at startIndex and ending at endIndex, and returns the new array.
+```lua
+local arr = {1, 2, 3, 4, 5}
+local newArr = tables.slice(arr, 1, 3)
+--[[
+newArr now contains:
+     [1] = 1,
+     [2] = 2,
+     [3] = 3
+]]
+```
+
+**Arguments**
+- tab(table)
+- startIndex(number)
+- endIndex(number)
+
+**Returns**
+- newArr(table)
+
+[Back to top](#top)
+***
+
+### splice
+##### tab, startIndex, remove, [...]
+Adds/removes items to/from an array, and returns the removed item(s). If remove is 0 no items are removed.
+```lua
+local arr = {1, 2, 3, 4, 5}
+local removed = tables.splice(arr, 1, 3, "Hi", 10)
+--[[
+arr is now:
+     [1] = 4,
+     [2] = 5,
+     [3] = "Hi",
+     [4] = 10
+removed contains:
+     [1] = 1,
+     [2] = 2,
+     [3] = 3
+]]
+```
+
+**Arguments**
+- tab(table)
+- startIndex(number)
+- remove(number)
+- ...(any number of arguments, optional)
+
+**Returns**
+- removed(table)
+
+[Back to top](#top)
+***
