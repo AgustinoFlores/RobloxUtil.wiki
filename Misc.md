@@ -54,23 +54,6 @@ Debounces the given function, normally used for clicked and touched events. (Cre
 
 ***
 
-### debounce
-##### func
-Debounces the given function, normally used for clicked and touched events. (Credit to Roblox for the original code)
-
-```lua
-  function onTouched(hit)
-      print("This part was touched by " .. hit.Name)
-  end
-  
-  part.Touched:Connect(debounce(onTouched))
-```
-
-**Arguments**
-- func(function)
-
-***
-
 ### switch
 ##### value
 Lua implemented switch case statement. Compares value to the indexes in the table. Returns the given value of the index it matches. If value doesn't equal an index then it returns the default value. If there is no default value then it returns nil. If one of the assigned values to an index is a function then that function will run. Currently supports number, string, boolean, and nil/null. Currently does not support Objects, tables and players.
